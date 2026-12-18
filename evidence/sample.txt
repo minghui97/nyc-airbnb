@@ -1,0 +1,7 @@
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/wdyual4m
+2026-12-17 20:17:39,236 Returning sample sample1.csv
+STEP get_data 2874581ece6b49d5baf1fa9eaa43417a
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/qpqmsq8s
+2026-12-17 20:17:46,859 Price filter kept 19001 of 20000 rows
+2026-12-17 20:17:46,870 Parsed last_review, retaining 3758 missing dates
+STEP basic_cleaning 2ba01fce63e04ad4b20b7a715320bf96

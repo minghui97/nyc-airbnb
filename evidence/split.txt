@@ -1,0 +1,13 @@
+test_data.py::test_column_names PASSED                                   [ 16%]
+test_data.py::test_neighborhood_names PASSED                             [ 33%]
+test_data.py::test_proper_boundaries PASSED                              [ 50%]
+test_data.py::test_similar_neigh_distrib PASSED                          [ 66%]
+test_data.py::test_row_count PASSED                                      [ 83%]
+test_data.py::test_price_range PASSED                                    [100%]
+============================== 6 passed in 6.27s ===============================
+STEP data_check 2ff063aa04534edfa63170616e315912
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/9tkks77k
+2026-12-17 20:18:09,839 Fetching artifact clean_sample.csv:latest
+2026-12-17 20:18:11,445 Uploading trainval_data.csv dataset
+2026-12-17 20:18:14,681 Uploading test_data.csv dataset
+STEP train_val_test_split dfa8cd3c671c436ab792dc901865017d

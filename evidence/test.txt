@@ -1,0 +1,4 @@
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/dx3zixky
+2026-12-17 20:19:26,595 Score: 0.5785957768992853
+2026-12-17 20:19:26,595 MAE: 33.40755285824635
+STEP test_regression_model 6d7aa4d32f084449ad9a720f0adc61a5

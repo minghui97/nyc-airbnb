@@ -1,0 +1,425 @@
+[
+  {
+    "id": "wdyual4m",
+    "name": "comic-wildflower-1",
+    "job": "download_file",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/wdyual4m",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:17:39Z",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "sample.csv:v0",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/raw_data/sample.csv/v0",
+        "digest": "aebf39122417b253efdd10647b1596d7",
+        "bytes": 2969029,
+        "rows": 20000
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "sample": "sample1.csv"
+    }
+  },
+  {
+    "id": "qpqmsq8s",
+    "name": "morning-lake-2",
+    "job": "basic_cleaning",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/qpqmsq8s",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:17:46Z",
+    "inputs": [
+      "sample.csv:v0"
+    ],
+    "outputs": [
+      {
+        "name": "clean_sample.csv:v0",
+        "aliases": [
+          "reference"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/clean_sample/clean_sample.csv/v0",
+        "digest": "d1caf0f1b6fe9e1d49d7c0b252c8b39a",
+        "bytes": 2789167,
+        "rows": 19001
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "max_price": 350,
+      "min_price": 10
+    }
+  },
+  {
+    "id": "j1bboznt",
+    "name": "lemon-dust-3",
+    "job": "data_tests",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/j1bboznt",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:18:02Z",
+    "inputs": [
+      "clean_sample.csv:v0"
+    ],
+    "outputs": [],
+    "metrics": {},
+    "config": {}
+  },
+  {
+    "id": "9tkks77k",
+    "name": "sage-fog-4",
+    "job": "train_val_test_split",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/9tkks77k",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:18:09Z",
+    "inputs": [
+      "clean_sample.csv:v0"
+    ],
+    "outputs": [
+      {
+        "name": "trainval_data.csv:v0",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/trainval_data/trainval_data.csv/v0",
+        "digest": "f63cd4ebcb0f08735b1ce5b050a76bb7",
+        "bytes": 2230467,
+        "rows": 15200
+      },
+      {
+        "name": "test_data.csv:v0",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/test_data/test_data.csv/v0",
+        "digest": "6cda7d42241d46e0ac5baf1185d5f869",
+        "bytes": 558906,
+        "rows": 3801
+      }
+    ],
+    "metrics": {},
+    "config": {}
+  },
+  {
+    "id": "6c4s2pzd",
+    "name": "solar-forest-5",
+    "job": "train_random_forest",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/6c4s2pzd",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:18:24Z",
+    "inputs": [
+      "trainval_data.csv:v0"
+    ],
+    "outputs": [
+      {
+        "name": "random_forest_export:v0",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/model_export/random_forest_export/v0",
+        "digest": "eea81368daee90577f87e1d956343327",
+        "bytes": 10388743
+      }
+    ],
+    "metrics": {
+      "mae": 36.29697878907054,
+      "r2": 0.5189198346392898
+    },
+    "config": {
+      "max_depth": 15,
+      "max_features": 0.1,
+      "max_tfidf_features": 10,
+      "n_estimators": 100
+    }
+  },
+  {
+    "id": "9jcm5aub",
+    "name": "spring-field-6",
+    "job": "train_random_forest",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/9jcm5aub",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:18:38Z",
+    "inputs": [
+      "trainval_data.csv:v0"
+    ],
+    "outputs": [
+      {
+        "name": "random_forest_export:v1",
+        "aliases": [
+          "prod"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/model_export/random_forest_export/v1",
+        "digest": "9464686616745af59e2ccc128b06bf67",
+        "bytes": 19275703
+      }
+    ],
+    "metrics": {
+      "mae": 33.785402796376864,
+      "r2": 0.5651034727811703
+    },
+    "config": {
+      "max_depth": 15,
+      "max_features": 0.33,
+      "max_tfidf_features": 10,
+      "n_estimators": 100
+    }
+  },
+  {
+    "id": "u8mnyeqc",
+    "name": "graceful-silence-7",
+    "job": "train_random_forest",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/u8mnyeqc",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:18:57Z",
+    "inputs": [
+      "trainval_data.csv:v0"
+    ],
+    "outputs": [
+      {
+        "name": "random_forest_export:v2",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/model_export/random_forest_export/v2",
+        "digest": "830c950e4cb0ac2a5cda754ec4e339ed",
+        "bytes": 20792455
+      }
+    ],
+    "metrics": {
+      "mae": 33.87834308127914,
+      "r2": 0.5608091896688673
+    },
+    "config": {
+      "max_depth": 15,
+      "max_features": 0.5,
+      "max_tfidf_features": 10,
+      "n_estimators": 100
+    }
+  },
+  {
+    "id": "dx3zixky",
+    "name": "usual-water-8",
+    "job": "test_model",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/dx3zixky",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:19:23Z",
+    "inputs": [
+      "random_forest_export:v1",
+      "test_data.csv:v0"
+    ],
+    "outputs": [],
+    "metrics": {
+      "mae": 33.40755285824635,
+      "r2": 0.5785957768992853
+    },
+    "config": {}
+  },
+  {
+    "id": "buprparj",
+    "name": "glorious-plant-9",
+    "job": "download_file",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/buprparj",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:19:32Z",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "sample.csv:v1",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/raw_data/sample.csv/v1",
+        "digest": "9da30961b426637efbb97e82313f490d",
+        "bytes": 7260087,
+        "rows": 48895
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "sample": "sample2.csv"
+    }
+  },
+  {
+    "id": "axe6kvkn",
+    "name": "tough-breeze-10",
+    "job": "basic_cleaning",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/axe6kvkn",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:19:41Z",
+    "inputs": [
+      "sample.csv:v1"
+    ],
+    "outputs": [
+      {
+        "name": "clean_sample.csv:v1",
+        "aliases": [],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/clean_sample/clean_sample.csv/v1",
+        "digest": "2409151b0bc11159424665273a820302",
+        "bytes": 6816435,
+        "rows": 46428
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "max_price": 350,
+      "min_price": 10
+    }
+  },
+  {
+    "id": "prq7pj9t",
+    "name": "laced-rain-11",
+    "job": "data_tests",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/prq7pj9t",
+    "commit": "a7d3bd59e8d7ee880e94ba339c65170eb6e9183c",
+    "created": "2026-12-18T03:19:51Z",
+    "inputs": [
+      "clean_sample.csv:v1",
+      "clean_sample.csv:v0"
+    ],
+    "outputs": [],
+    "metrics": {},
+    "config": {}
+  },
+  {
+    "id": "zrt325gz",
+    "name": "rich-flower-12",
+    "job": "download_file",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/zrt325gz",
+    "commit": "f4cebd8351671010a74059d1787fc84bd3d6680e",
+    "created": "2026-12-18T03:20:01Z",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "sample.csv:v1",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/raw_data/sample.csv/v1",
+        "digest": "9da30961b426637efbb97e82313f490d",
+        "bytes": 7260087,
+        "rows": 48895
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "sample": "sample2.csv"
+    }
+  },
+  {
+    "id": "e5vp7uap",
+    "name": "deft-cosmos-13",
+    "job": "basic_cleaning",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/e5vp7uap",
+    "commit": "f4cebd8351671010a74059d1787fc84bd3d6680e",
+    "created": "2026-12-18T03:20:05Z",
+    "inputs": [
+      "sample.csv:v1"
+    ],
+    "outputs": [
+      {
+        "name": "clean_sample.csv:v2",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/clean_sample/clean_sample.csv/v2",
+        "digest": "c4a8b5e24d07c140d76071c994f90cdc",
+        "bytes": 6816304,
+        "rows": 46427
+      }
+    ],
+    "metrics": {},
+    "config": {
+      "max_price": 350,
+      "min_price": 10
+    }
+  },
+  {
+    "id": "21xgn35j",
+    "name": "giddy-music-14",
+    "job": "data_tests",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/21xgn35j",
+    "commit": "f4cebd8351671010a74059d1787fc84bd3d6680e",
+    "created": "2026-12-18T03:20:16Z",
+    "inputs": [
+      "clean_sample.csv:v2",
+      "clean_sample.csv:v0"
+    ],
+    "outputs": [],
+    "metrics": {},
+    "config": {}
+  },
+  {
+    "id": "rad2yamv",
+    "name": "autumn-plant-15",
+    "job": "train_val_test_split",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/rad2yamv",
+    "commit": "f4cebd8351671010a74059d1787fc84bd3d6680e",
+    "created": "2026-12-18T03:20:24Z",
+    "inputs": [
+      "clean_sample.csv:v2"
+    ],
+    "outputs": [
+      {
+        "name": "trainval_data.csv:v1",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/trainval_data/trainval_data.csv/v1",
+        "digest": "6fb97464869a40ac65d9948790a64a94",
+        "bytes": 5452560,
+        "rows": 37141
+      },
+      {
+        "name": "test_data.csv:v1",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/test_data/test_data.csv/v1",
+        "digest": "c51f6ee620502face8948b28c3933fe8",
+        "bytes": 1363950,
+        "rows": 9286
+      }
+    ],
+    "metrics": {},
+    "config": {}
+  },
+  {
+    "id": "hlaui0ek",
+    "name": "unique-frog-16",
+    "job": "train_random_forest",
+    "status": "finished",
+    "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/runs/hlaui0ek",
+    "commit": "f4cebd8351671010a74059d1787fc84bd3d6680e",
+    "created": "2026-12-18T03:20:37Z",
+    "inputs": [
+      "trainval_data.csv:v1"
+    ],
+    "outputs": [
+      {
+        "name": "random_forest_export:v3",
+        "aliases": [
+          "latest"
+        ],
+        "url": "https://wandb.ai/minghui97-personal/nyc_airbnb/artifacts/model_export/random_forest_export/v3",
+        "digest": "1a6c4eaaaf99091dc0a284307f65834b",
+        "bytes": 33278567
+      }
+    ],
+    "metrics": {
+      "mae": 31.888951085336732,
+      "r2": 0.5953016055822966
+    },
+    "config": {
+      "max_depth": 15,
+      "max_features": 0.33,
+      "max_tfidf_features": 10,
+      "n_estimators": 100
+    }
+  }
+]

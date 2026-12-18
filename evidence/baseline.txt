@@ -1,0 +1,16 @@
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/buprparj
+2026-12-17 20:19:32,139 Returning sample sample2.csv
+STEP get_data 74146b552e1c481fb8658f54860738b4
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/axe6kvkn
+2026-12-17 20:19:41,738 Price filter kept 46428 of 48895 rows
+2026-12-17 20:19:41,747 Parsed last_review, retaining 9182 missing dates
+STEP basic_cleaning 5d5c10a9da3143389c2af6529b4689e9
+test_data.py::test_column_names PASSED                                   [ 16%]
+test_data.py::test_neighborhood_names PASSED                             [ 33%]
+test_data.py::test_proper_boundaries FAILED                              [ 50%]
+test_data.py::test_similar_neigh_distrib PASSED                          [ 66%]
+test_data.py::test_row_count PASSED                                      [ 83%]
+test_data.py::test_price_range PASSED                                    [100%]
+E       assert np.int64(1) == 0
+FAILED test_data.py::test_proper_boundaries - assert np.int64(1) == 0
+========================= 1 failed, 5 passed in 4.85s ==========================

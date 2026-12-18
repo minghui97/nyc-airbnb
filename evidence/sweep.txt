@@ -1,0 +1,9 @@
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/6c4s2pzd
+INFO:__main__:MAE: 36.29697879
+STEP train_random_forest 6ed38f218f53450f94d809639faf95a6
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/9jcm5aub
+INFO:__main__:MAE: 33.78540280
+STEP train_random_forest 84b455bb440b4537a3c02f376a89c017
+wandb: 🚀 View run at https://wandb.ai/minghui97-personal/nyc_airbnb/runs/u8mnyeqc
+INFO:__main__:MAE: 33.87834308
+STEP train_random_forest e6dd294962aa4d688f353bb3051092c8
