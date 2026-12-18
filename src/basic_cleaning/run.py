@@ -23,6 +23,9 @@ def go(args):
     logger.info("Price filter kept %d of %d rows", len(df), len(frame))
     df["last_review"] = pd.to_datetime(df.last_review)
     logger.info("Parsed last_review, retaining %d missing dates", df.last_review.isna().sum())
+    inside = df.longitude.between(-74.25, -73.50) & df.latitude.between(40.5, 41.2)
+    logger.info("Excluded %d listings outside the NYC rectangle", (~inside).sum())
+    df = df.loc[inside].copy()
     logger.info("Saving and logging %s", args.output_artifact)
     df.to_csv(args.output_artifact, index=False)
     log_artifact(args.output_artifact, args.output_type, args.output_description,
