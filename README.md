@@ -1,6 +1,6 @@
 # NYC rental pricing pipeline
 
-Estimate USD per night on listings priced from 10 through 350. This local study derives from Udacity's rental pipeline. See LICENSE.txt. [GitHub repository](https://github.com/minghui97/nyc-airbnb) · [Releases](https://github.com/minghui97/nyc-airbnb/releases)
+Estimate USD per night on listings priced from 10 through 350. This local study derives from Udacity's rental pipeline. See LICENSE.txt. [W&B project](https://wandb.ai/minghui97-personal/nyc_airbnb) · [GitHub repository](https://github.com/minghui97/nyc-airbnb) · [Releases](https://github.com/minghui97/nyc-airbnb/releases)
 
 ## Run locally
 
@@ -42,3 +42,4 @@ Keep reference fixed when moving to sample2. The first release should fail the b
 The input CSV has asking prices rather than realized bookings. The estimator uses ordered room type, one-hot borough, zero-imputed counts and coordinates, days since review relative to the training fold, and a title vocabulary learned during fitting. The date anchor remains fixed for single-record scoring. The next evaluation should reserve a later week and separate hosts across folds. Missing borough values may be imputed at prediction time but training data must pass the borough contract.
 
 In online mode the artifact helper uses W&B reads, writes and aliases. That mode requires separately configured access and manually assigned reference and prod aliases. Use the two release tags to reproduce the boundary regression and correction.
+
